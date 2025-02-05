@@ -1,0 +1,2 @@
+# Welcome to the PT-Browser_ext wiki!
+although the name could be a bit better(working on it), it made sense to make acronyms of "pomodoro technique", the purpose of this process is to develop one for people who has a low attention span(like me[guilty!]). the development will consist of working with python from ground up, focusing on using less memory and to be reliable. 
